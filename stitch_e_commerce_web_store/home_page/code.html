@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CURATOR | The Digital Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "error": "#a83836",
+                        "primary-fixed": "#e5e2e1",
+                        "on-primary-container": "#525151",
+                        "surface-variant": "#dee3e6",
+                        "secondary-fixed": "#e8e1db",
+                        "surface-dim": "#d5dbdd",
+                        "tertiary": "#586066",
+                        "primary-fixed-dim": "#d6d4d3",
+                        "on-tertiary-container": "#4b5359",
+                        "on-surface-variant": "#5a6062",
+                        "surface-tint": "#605f5f",
+                        "inverse-on-surface": "#9b9d9e",
+                        "surface-container": "#ebeef0",
+                        "error-container": "#fa746f",
+                        "surface-container-highest": "#dee3e6",
+                        "on-primary-fixed": "#403f3f",
+                        "secondary-dim": "#56524e",
+                        "surface-container-high": "#e5e9eb",
+                        "on-tertiary-fixed": "#384046",
+                        "tertiary-container": "#dce3eb",
+                        "on-secondary-container": "#55514d",
+                        "surface-container-low": "#f1f4f5",
+                        "on-background": "#2d3335",
+                        "on-error": "#fff7f6",
+                        "on-primary-fixed-variant": "#5c5b5b",
+                        "on-primary": "#fbf8f8",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#5f5b56",
+                        "tertiary-fixed": "#dce3eb",
+                        "outline": "#767c7e",
+                        "on-tertiary-fixed-variant": "#545d63",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#423f3b",
+                        "outline-variant": "#adb3b5",
+                        "on-error-container": "#6e0a12",
+                        "error-dim": "#67040d",
+                        "on-secondary": "#fff8f1",
+                        "on-tertiary": "#f4f9ff",
+                        "on-surface": "#2d3335",
+                        "tertiary-dim": "#4c545a",
+                        "primary": "#605f5f",
+                        "primary-dim": "#545353",
+                        "background": "#f8f9fa",
+                        "secondary-fixed-dim": "#dad3cd",
+                        "primary-container": "#e5e2e1",
+                        "secondary-container": "#e8e1db",
+                        "tertiary-fixed-dim": "#cdd5dc",
+                        "secondary": "#635e5a",
+                        "inverse-surface": "#0c0f10"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<nav class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-zinc-900/70 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-zinc-600 dark:text-zinc-400 hover:opacity-80 transition-opacity cursor-pointer active:duration-150 scale-95" data-icon="search">search</span>
+</div>
+<div class="font-manrope tracking-tight font-bold text-xl font-bold tracking-tighter text-zinc-800 dark:text-zinc-100 uppercase">CURATOR</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-zinc-600 dark:text-zinc-400 hover:opacity-80 transition-opacity cursor-pointer active:duration-150 scale-95" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</nav>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto space-y-16">
+<header class="relative overflow-hidden rounded-xl bg-surface-container-low min-h-[530px] flex items-center px-8 md:px-16">
+<div class="z-10 max-w-xl space-y-6">
+<span class="font-label text-[0.6875rem] uppercase tracking-widest text-on-surface-variant font-bold">New Arrival — Season 04</span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter leading-[0.9] text-on-background">ESSENTIALS REIMAGINED.</h1>
+<p class="font-body text-on-surface-variant max-w-sm">A curated collection of functional objects designed for the modern dwelling.</p>
+<div class="pt-4">
+<button class="bg-gradient-to-br from-primary to-primary-dim text-on-primary px-8 py-3 rounded-md font-medium text-sm flex items-center gap-2 hover:opacity-90 transition-all">
+                        EXPLORE COLLECTION
+                    </button>
+</div>
+</div>
+<div class="absolute right-0 top-0 h-full w-full md:w-2/3 -z-0">
+<img alt="Minimalist living room" class="w-full h-full object-cover grayscale-[20%] opacity-90" data-alt="Modern minimalist living room with beige linen sofa, marble coffee table, and soft sculptural lighting, high-end editorial photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADb7ku6ixHtuJ5iHMw5sBzzhCqcgdZP_T32D5Z0fuVOAWotRuQvJOgawKJuIe8wtMjVlEqYwWh7ECmF1vu0X-19noctPMvBw3PNRTBuS4VLsssFuw2iGAHyfBSaylkLTjvROfWq9QMTXwMe3WmP1aQjl80voyXDvxB3YP7K6tUPhrGOx156zc1euOfmfSZtrze3yyv9Q88RFFXZo1ZbGkKj-Br1QExy1wvYgGuyMiDHyNTNMoiDm7fCsGX0PfAMTGieo_3wNGlHdbQ"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-low via-transparent to-transparent"></div>
+</div>
+</header>
+<section class="space-y-8">
+<div class="flex items-end justify-between">
+<div class="space-y-1">
+<span class="font-label text-[0.6875rem] uppercase tracking-widest text-primary font-bold">Objects of Desire</span>
+<h2 class="font-headline text-3xl font-bold tracking-tight text-on-background">Current Curations</h2>
+</div>
+<a class="font-label text-xs uppercase tracking-widest font-bold border-b border-primary pb-1 text-primary hover:opacity-70 transition-opacity" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="group relative space-y-4">
+<div class="aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-lowest relative">
+<img alt="Handcrafted ceramic vase" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a textured matte black ceramic vase on a white plinth with sharp architectural shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZEBXjjzPujK_jTiK08KBAta-zZCgdJaPfOVJkM6ZqpXEEIKtWiiNRpN97DGBjNhgvwKzvxhjZKVIjWjpjb8sjEdXcpiDJsRB8GmwAtbL6e5orIuoZWkJTfKTQyZIL7LvA3hOlVVlfW0q50GwU7VIk_07HygxVrEuQYSqkbRbQLIp5jRN_ZbMxfDqUfpX1OgqQddxVs-XspXlDf4MJnyfLGH9c1mOhJOurkRg0lgSI7xgBoLpV-2rOCPOuniaH3EgK25JAwXjN4md1"/>
+<div class="absolute bottom-4 right-4 flex items-center justify-center translate-y-4 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+<button class="bg-surface-container-lowest text-on-surface p-3 rounded-full shadow-2xl">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline font-bold text-lg text-on-background">No. 08 Ritual Vase</h3>
+<p class="font-body text-sm text-on-surface-variant">$124.00</p>
+</div>
+</div>
+<div class="group relative space-y-4 lg:mt-12">
+<div class="aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-lowest relative">
+<img alt="Designer loungewear" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Editorial fashion shot of high-end neutral toned loungewear draped over a sculptural wooden chair against a sand-colored wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeKRmg_I6O3QQiy84f2p3cACdQ8ZC1oErQ0TkK1XTZf7TtkGCx0DYXrS3-EG4ym-17csj8wlf0ipRtAZ8LcMpxFxgk9IEW_9LUug-34rH2wC-Ygvf1Tw7ZAhERJUiT04xinphdVtXWAM4RTdOMLc4zKys7FuDrJIpq2FaayW-KeX56H0SE16GieHL6IzPPmJwC2TqtzYImvkTYh8U1xMysM2es3XT2f_6CqVKkAXLh00TydtPvjahgF2Lfh1uObMTleiGSfusBKf4q"/>
+<div class="absolute bottom-4 right-4 flex items-center justify-center translate-y-4 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+<button class="bg-surface-container-lowest text-on-surface p-3 rounded-full shadow-2xl">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline font-bold text-lg text-on-background">Linen Ensemble</h3>
+<p class="font-body text-sm text-on-surface-variant">$280.00</p>
+</div>
+</div>
+<div class="group relative space-y-4">
+<div class="aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-lowest relative">
+<img alt="Luxury watch" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist white designer watch on a marble surface with soft, diffused top lighting and high-contrast shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTX11JQT32wOzeL2sdEoIhXb2O_FMoqSBj3sUYXKLdgjydXRHjndi-NIdMy8At9SEIuydfYvRHmcn9npir6YiKQEXPGiypuQnw2kvJija7xPHpczzAeZZ6NhYDLbNd72UhGhlmKVAkGedcQp_cxA_4ZItNSz2Z_KVtjFmuJqaLLaXEtgWdkoJSJgGk0p4bqtr6x0XxPEjEaC90aKx6DA8wSpSowgJWfYmZDpyrAKmshrnA-iqo6Ls4lCxFRXtgiJgxAw9O_bQRVQJ1"/>
+<div class="absolute bottom-4 right-4 flex items-center justify-center translate-y-4 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+<button class="bg-surface-container-lowest text-on-surface p-3 rounded-full shadow-2xl">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline font-bold text-lg text-on-background">Tempo Chronograph</h3>
+<p class="font-body text-sm text-on-surface-variant">$450.00</p>
+</div>
+</div>
+<div class="group relative space-y-4 lg:mt-12">
+<div class="aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-lowest relative">
+<img alt="Modernist lounge chair" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Sleek mid-century modern lounge chair in soft charcoal fabric sitting on a light oak floor in a bright airy studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEd1J7P0PndbJBUW_Im0xu3-Z7i49kDC9dOLnzz4hw7XE1fng0tQMJhyUlhwkpm1q9Pa0lmndwg7x8Bd5CgvcVmIHJzAlg2c83MovMkBbsL6I42eqHOWmsA5eEDcFBQpKzMwtyZsydR1_r3hZJCBIXLHnOO40P36Qjfk_7Xvp02Z1pYG8tOhtW9aSZaB3PC1W2mFes7pqhd7lGqRVQiiiyT5L8fKiyKK-yk8NSdiB1cvZreOxvOwpa8P41bA4sdP-u-woKmhTej336"/>
+<div class="absolute bottom-4 right-4 flex items-center justify-center translate-y-4 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+<button class="bg-surface-container-lowest text-on-surface p-3 rounded-full shadow-2xl">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline font-bold text-lg text-on-background">The Monolith Chair</h3>
+<p class="font-body text-sm text-on-surface-variant">$1,200.00</p>
+</div>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center bg-surface-container-high rounded-xl overflow-hidden p-8 md:p-0">
+<div class="md:col-span-5 md:p-16 space-y-6">
+<span class="font-label text-[0.6875rem] uppercase tracking-widest text-primary font-bold">Our Philosophy</span>
+<h2 class="font-headline text-4xl font-extrabold tracking-tighter leading-tight text-on-background">REFINING THE EVERYDAY.</h2>
+<p class="font-body text-on-surface-variant">We believe that luxury isn't about excess, but the elimination of the unnecessary. Each piece in our gallery is chosen for its enduring quality and quiet confidence.</p>
+<div class="pt-2">
+<button class="border border-outline px-6 py-2 rounded-md font-medium text-xs tracking-widest uppercase hover:bg-on-background hover:text-surface transition-colors">The Manifesto</button>
+</div>
+</div>
+<div class="md:col-span-7 h-[400px] md:h-full">
+<img alt="Artistic lamp detail" class="w-full h-full object-cover" data-alt="Abstract close-up of a designer table lamp casting soft radial light onto a grey concrete wall in a moody evening setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE6sZFqBZMtV1w2iijdNz_kojEno-dwoO0Y4FkIMazzrSun91lLyiLKKd4fbAddfGBdh4TeTAhvFFfgbpmiiEt5SI7uVbLqISl7uoJINpropJIQWknun8ykNIEI8DQQ9fiaJRVJ6eE42tt4VzlC_GA3SdhsyFXJzQkT-bAH43XUdhHYcB9IYv5YZkk9HCTlBhOhms_LmCSxrCOEBDOqMzAsDL-zRtb74JVbiST2KiFCwYMJzd7EnF356aXPogE2QSoh_LjgVIGRaLB"/>
+</div>
+</section>
+</main>
+<footer class="bg-slate-50/70 dark:bg-zinc-900/70 backdrop-blur-xl border-t border-zinc-200/20 fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-8 pb-safe z-50 shadow-2xl shadow-zinc-900/5">
+<div class="flex flex-col items-center justify-center text-zinc-900 dark:text-zinc-50 font-bold border-t-2 border-zinc-800 dark:border-zinc-100 pt-2 cursor-pointer transition-transform duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-inter text-[10px] font-bold uppercase tracking-widest mt-1">HOME</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 pt-2 cursor-pointer hover:text-zinc-700 dark:hover:text-zinc-200 transition-transform duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-inter text-[10px] font-bold uppercase tracking-widest mt-1">CART</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 pt-2 cursor-pointer hover:text-zinc-700 dark:hover:text-zinc-200 transition-transform duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-inter text-[10px] font-bold uppercase tracking-widest mt-1">PROFILE</span>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "error": "#a83836",
+                        "primary-fixed": "#e5e2e1",
+                        "on-primary-container": "#525151",
+                        "surface-variant": "#dee3e6",
+                        "secondary-fixed": "#e8e1db",
+                        "surface-dim": "#d5dbdd",
+                        "tertiary": "#586066",
+                        "primary-fixed-dim": "#d6d4d3",
+                        "on-tertiary-container": "#4b5359",
+                        "on-surface-variant": "#5a6062",
+                        "surface-tint": "#605f5f",
+                        "inverse-on-surface": "#9b9d9e",
+                        "surface-container": "#ebeef0",
+                        "error-container": "#fa746f",
+                        "surface-container-highest": "#dee3e6",
+                        "on-primary-fixed": "#403f3f",
+                        "secondary-dim": "#56524e",
+                        "surface-container-high": "#e5e9eb",
+                        "on-tertiary-fixed": "#384046",
+                        "tertiary-container": "#dce3eb",
+                        "on-secondary-container": "#55514d",
+                        "surface-container-low": "#f1f4f5",
+                        "on-background": "#2d3335",
+                        "on-error": "#fff7f6",
+                        "on-primary-fixed-variant": "#5c5b5b",
+                        "on-primary": "#fbf8f8",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#5f5b56",
+                        "tertiary-fixed": "#dce3eb",
+                        "outline": "#767c7e",
+                        "on-tertiary-fixed-variant": "#545d63",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#423f3b",
+                        "outline-variant": "#adb3b5",
+                        "on-error-container": "#6e0a12",
+                        "error-dim": "#67040d",
+                        "on-secondary": "#fff8f1",
+                        "on-tertiary": "#f4f9ff",
+                        "on-surface": "#2d3335",
+                        "tertiary-dim": "#4c545a",
+                        "primary": "#605f5f",
+                        "primary-dim": "#545353",
+                        "background": "#f8f9fa",
+                        "secondary-fixed-dim": "#dad3cd",
+                        "primary-container": "#e5e2e1",
+                        "secondary-container": "#e8e1db",
+                        "tertiary-fixed-dim": "#cdd5dc",
+                        "secondary": "#635e5a",
+                        "inverse-surface": "#0c0f10"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.375rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 40px 60px -20px rgba(45, 51, 53, 0.06);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-background selection:bg-primary/10">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<button class="text-zinc-600 hover:opacity-80 transition-opacity active:scale-95 active:duration-150">
+<span class="material-symbols-outlined">search</span>
+</button>
+<h1 class="text-xl font-bold tracking-tighter text-zinc-800 uppercase font-headline">CURATOR</h1>
+<button class="text-zinc-600 hover:opacity-80 transition-opacity active:scale-95 active:duration-150">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</header>
+<main class="pt-16 pb-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Breadcrumbs -->
+<nav class="py-8">
+<ol class="flex items-center space-x-2 text-[10px] font-bold uppercase tracking-widest text-on-surface-variant/60 font-label">
+<li><a class="hover:text-primary transition-colors" href="#">HOME</a></li>
+<li class="material-symbols-outlined text-[12px]">chevron_right</li>
+<li><a class="hover:text-primary transition-colors" href="#">OBJECTS</a></li>
+<li class="material-symbols-outlined text-[12px]">chevron_right</li>
+<li class="text-on-surface">SERENE VESSEL</li>
+</ol>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+<!-- Gallery Section: Asymmetrical Layout -->
+<section class="lg:col-span-7 space-y-8">
+<div class="relative group aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low editorial-shadow">
+<img alt="Main product view" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist handmade ceramic vase with textured matte finish sitting in soft natural morning light on a white marble plinth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoeFGqxdOLe2i9eKIbZmNNyrK1D8KK9MYub3ENNX2wUYsTlS8yOv49w1z7nIYk1hxFUIPmIaYnz0RTXcZOps_ueZlRPKUJibVA5_SO5RgrRtLXpPq17IOOLwPOtWM13NZnzTVy-OTmvwuWyx7qUeBNFwapLMEt0HN3fZZXNyGrojticoRXn8neVGzTsq0n6bdqU3lALeOAg7AlLPEAnde_83WrM3eHZs34HrB9_nYOVBl6HGrvxS2r9JPeNmvyhvsGWF8Yr2Yshxd_"/>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="aspect-square bg-surface-container-low rounded-xl overflow-hidden editorial-shadow mt-12">
+<img alt="Detail shot" class="w-full h-full object-cover" data-alt="Close-up detail of a textured ceramic surface showing organic porous grain and subtle warm gray tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5mmVkKhBuv-2z-YNDdvmFW-5saRbSBsoSk3-vB_3qmxQQd-rM8d30hqMX6VLYZASH6bvL7jfn3gh-Vzjrtq6ST3mW16_Z29ogcKRaZ8SZVTh6MHbUlAm7lVY0q80UHU7glwxXCNJphoPeA60WwRp6RNRGobJ3qyvfRV3zxTI_UCvwF9FGNllx-G_svgRpdPBjHuSJdCECVQk2IL9aMgjGBcUFD2qOHl_BnMYWajkQLs2TVN02MOQV5K2BU6bTS63bqFglvl_yFjSr"/>
+</div>
+<div class="aspect-[3/4] bg-surface-container-low rounded-xl overflow-hidden editorial-shadow">
+<img alt="Lifestyle shot" class="w-full h-full object-cover" data-alt="A minimalist living room setting with a single ceramic vase holding a dried botanical branch against a soft beige wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUOlNUjIGSkDO2VQaQExfhXzifumGjjn0Ghy3f9xrg7Yt_96pZgD_gsWvyh0un_XTvNUG2k-X7RLC5vD_en4HpHK2LHjtXXeSNG3-ert9vAUdLwNJRAYg5Vdb-fml9PvJ4s-uASyacezhsnXPfPj99QdYcrfEnuR2BWbemCRfHCbxK7KopCYyJs64uXQ_1Uc1Yy5NE_XQ0V0W8GQ9OCwe0JFEWHGD5rK3wHSLQBMGp4YuOxLlkuFQiAz0gjMeYmr297mB0RD3_A6GT"/>
+</div>
+</div>
+</section>
+<!-- Product Info Section -->
+<section class="lg:col-span-5 lg:sticky lg:top-32 h-fit">
+<div class="space-y-10">
+<!-- Header -->
+<div class="space-y-4">
+<span class="inline-block py-1 px-3 bg-surface-container-highest text-[10px] font-bold uppercase tracking-[0.1em] rounded-full text-on-surface-variant font-label">
+                            LIMITED EDITION
+                        </span>
+<h2 class="text-5xl font-headline font-bold tracking-tight text-on-surface leading-[1.1]">
+                            Serene <br/> Vessel No. 04
+                        </h2>
+<div class="flex items-center space-x-4">
+<p class="text-2xl font-headline font-bold text-primary">$285.00</p>
+<span class="text-on-surface-variant/40 line-through text-lg font-headline font-medium">$340.00</span>
+</div>
+</div>
+<!-- Description -->
+<div class="space-y-6">
+<div class="h-px w-12 bg-outline-variant/30"></div>
+<p class="text-on-surface-variant leading-relaxed text-lg max-w-md font-body">
+                            An exploration of form and tactile depth. Hand-thrown in our Copenhagen studio, this vessel features a porous, unglazed exterior that captures the shifting play of light throughout the day.
+                        </p>
+</div>
+<!-- Selection Controls -->
+<div class="space-y-8">
+<!-- Color Way -->
+<div class="space-y-4">
+<span class="text-[11px] font-bold uppercase tracking-widest text-on-surface font-label">FINISH / CHALK</span>
+<div class="flex space-x-3">
+<button class="w-10 h-10 rounded-full bg-[#E8E4E1] ring-2 ring-offset-4 ring-primary"></button>
+<button class="w-10 h-10 rounded-full bg-[#525151] ring-offset-4 ring-transparent hover:ring-outline-variant transition-all"></button>
+<button class="w-10 h-10 rounded-full bg-[#A89F96] ring-offset-4 ring-transparent hover:ring-outline-variant transition-all"></button>
+</div>
+</div>
+<!-- Size -->
+<div class="space-y-4">
+<div class="flex justify-between items-center max-w-sm">
+<span class="text-[11px] font-bold uppercase tracking-widest text-on-surface font-label">DIMENSIONS</span>
+<button class="text-[10px] font-bold text-primary underline underline-offset-4 hover:opacity-70 transition-opacity">SIZE GUIDE</button>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-3 rounded-lg border border-outline-variant/20 bg-surface-container-lowest text-sm font-semibold hover:border-primary transition-colors">SMALL</button>
+<button class="px-6 py-3 rounded-lg border-2 border-primary bg-surface-container-lowest text-sm font-bold text-primary">MEDIUM</button>
+<button class="px-6 py-3 rounded-lg border border-outline-variant/20 bg-surface-container-lowest text-sm font-semibold opacity-40 cursor-not-allowed">LARGE</button>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="pt-4 flex flex-col sm:flex-row gap-4">
+<button class="flex-grow bg-gradient-to-br from-primary to-primary-dim text-on-primary font-bold py-5 px-8 rounded-lg editorial-shadow active:scale-95 transition-transform flex items-center justify-center space-x-3">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+<span>ADD TO CART</span>
+</button>
+<button class="p-5 rounded-lg border border-outline-variant/30 text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<!-- Details Accordion (Simplified) -->
+<div class="space-y-2 border-t border-outline-variant/10 pt-8">
+<details class="group py-2">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<span class="text-[11px] font-bold uppercase tracking-widest font-label">CRAFTMANSHIP</span>
+<span class="material-symbols-outlined text-[18px] group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 text-on-surface-variant text-sm font-body leading-relaxed">
+                                Each piece is individually hand-thrown and fired twice at 1200°C. Slight variations in size and finish are hallmarks of the artisanal process.
+                            </div>
+</details>
+<details class="group py-2">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<span class="text-[11px] font-bold uppercase tracking-widest font-label">SHIPPING &amp; RETURNS</span>
+<span class="material-symbols-outlined text-[18px] group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 text-on-surface-variant text-sm font-body leading-relaxed">
+                                Complimentary shipping on orders over $500. Standard delivery 3-5 business days. Returns accepted within 14 days.
+                            </div>
+</details>
+</div>
+</div>
+</section>
+</div>
+<!-- Curated Section -->
+<section class="mt-32 space-y-12">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6">
+<div class="space-y-4">
+<span class="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/60 font-label">CURATED COLLECTION</span>
+<h3 class="text-4xl font-headline font-bold tracking-tight">Complete the Scene</h3>
+</div>
+<a class="text-sm font-bold text-primary underline underline-offset-8 decoration-1 hover:opacity-70 transition-opacity" href="#">EXPLORE ALL OBJECTS</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Related Item 1 -->
+<div class="space-y-6 group">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden relative">
+<img alt="Complementary product" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern geometric stone candle holder with a single ivory taper candle against a soft shadow-filled background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmVi4VndoH7q_UJRdgZKztgtPGhIp0kIhbRLIkbdwr4vDBCGrWOVSDhaAnFVk_4p6d6XfLTXr9NwEE6bB6sHpJ7I45tDw7BBWAvKRDFY6-w1swMLpL_Pw2aup6P_E0X9xxgXf7USNZ-2g-HBDVFcbsyjDF-vjLz5zz8di6e0_aRO54vZohlMOvmCsUitQjKeA_nm_dbDR1IDk4Rg_uhdctBtsH77429-vkU4p4w6d664DB55GyNKl8nrnFmCUw6G7LeaEPtct-b59p"/>
+<button class="absolute bottom-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="space-y-2">
+<h4 class="font-headline font-bold text-lg">Monolith Candle Holder</h4>
+<p class="text-primary font-bold text-sm">$85.00</p>
+</div>
+</div>
+<!-- Related Item 2 -->
+<div class="space-y-6 group md:translate-y-12">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden relative">
+<img alt="Complementary product" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Linen textured coffee table book with elegant typography on the cover, placed on a light oak surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyJT8QyUMvc53zcPsabTsGxlyTqwuO_8uuMn6grTjisUcetj-0CBWvSaM7zRF5ThfVqIelrsXqUNtzTmGgrIQnAtPjmZiM6yDmj3LyZw6SEKzDbD96k0DK6OXMVJ9tZyIGv6-8OWJT_IlKj20B8ocJL3Vf7bPmY57pjZuW2qwDcubjnhNCI9e8CwnZbGYUJIgMmv5swBVBTMeFI2gt7yHG2VoEaCxa9xA6lN07Sd_vkKy0EwEP0aPOmd3CUNPcxENg8-a19AvCkkhu"/>
+<button class="absolute bottom-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="space-y-2">
+<h4 class="font-headline font-bold text-lg">The Nordic Interior</h4>
+<p class="text-primary font-bold text-sm">$60.00</p>
+</div>
+</div>
+<!-- Related Item 3 -->
+<div class="space-y-6 group">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden relative">
+<img alt="Complementary product" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist abstract wall art in a thin black wooden frame, featuring neutral brush strokes in beige and charcoal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8K5baD03QU_IpQL23x_glM2lVfzMVa_SDym_LqKaD-7G-yoh1LqHNAFcO0KwKxUq3C3CtJUEtmRPWMA80s7O5Wp4s5r7giGEufxjW_gGgMuaMlxRKRvja8iTeYA_szZSLoAjoEDn6nEhvAGTKCb9ke8_2x1lWhLx-NVvSQrVk-SH_8He5vmlaNoKJfjHxn0qoNgqch_a8wo6ygRkq192WpCtPKABHE93YkhYRV_tHHUPBoUYJj3ibz1U2lBQpJHhxLgPsczApAu3l"/>
+<button class="absolute bottom-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="space-y-2">
+<h4 class="font-headline font-bold text-lg">Abstract Study No. 12</h4>
+<p class="text-primary font-bold text-sm">$155.00</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Hidden on desktop as per Shell Visibility rules) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full h-20 bg-slate-50/70 backdrop-blur-xl flex justify-around items-center px-8 pb-safe z-50 shadow-2xl shadow-zinc-900/5 border-t border-zinc-200/20">
+<a class="flex flex-col items-center justify-center text-zinc-400 pt-2 transition-transform duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-inter text-[10px] font-bold uppercase tracking-widest mt-1">HOME</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-900 font-bold border-t-2 border-zinc-800 pt-2 transition-transform duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="font-inter text-[10px] font-bold uppercase tracking-widest mt-1">CART</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 pt-2 transition-transform duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-inter text-[10px] font-bold uppercase tracking-widest mt-1">PROFILE</span>
+</a>
+</nav>
+<!-- Contextual FAB (Suppressed on Product Details as per rules) -->
+</body></html>

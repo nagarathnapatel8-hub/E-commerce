@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "error": "#a83836",
+                        "primary-fixed": "#e5e2e1",
+                        "on-primary-container": "#525151",
+                        "surface-variant": "#dee3e6",
+                        "secondary-fixed": "#e8e1db",
+                        "surface-dim": "#d5dbdd",
+                        "tertiary": "#586066",
+                        "primary-fixed-dim": "#d6d4d3",
+                        "on-tertiary-container": "#4b5359",
+                        "on-surface-variant": "#5a6062",
+                        "surface-tint": "#605f5f",
+                        "inverse-on-surface": "#9b9d9e",
+                        "surface-container": "#ebeef0",
+                        "error-container": "#fa746f",
+                        "surface-container-highest": "#dee3e6",
+                        "on-primary-fixed": "#403f3f",
+                        "secondary-dim": "#56524e",
+                        "surface-container-high": "#e5e9eb",
+                        "on-tertiary-fixed": "#384046",
+                        "tertiary-container": "#dce3eb",
+                        "on-secondary-container": "#55514d",
+                        "surface-container-low": "#f1f4f5",
+                        "on-background": "#2d3335",
+                        "on-error": "#fff7f6",
+                        "on-primary-fixed-variant": "#5c5b5b",
+                        "on-primary": "#fbf8f8",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#5f5b56",
+                        "tertiary-fixed": "#dce3eb",
+                        "outline": "#767c7e",
+                        "on-tertiary-fixed-variant": "#545d63",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#423f3b",
+                        "outline-variant": "#adb3b5",
+                        "on-error-container": "#6e0a12",
+                        "error-dim": "#67040d",
+                        "on-secondary": "#fff8f1",
+                        "on-tertiary": "#f4f9ff",
+                        "on-surface": "#2d3335",
+                        "tertiary-dim": "#4c545a",
+                        "primary": "#605f5f",
+                        "primary-dim": "#545353",
+                        "background": "#f8f9fa",
+                        "secondary-fixed-dim": "#dad3cd",
+                        "primary-container": "#e5e2e1",
+                        "secondary-container": "#e8e1db",
+                        "tertiary-fixed-dim": "#cdd5dc",
+                        "secondary": "#635e5a",
+                        "inverse-surface": "#0c0f10"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .editorial-title {
+            font-family: 'Manrope', sans-serif;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background bg-surface-container-low min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-zinc-900/70 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="text-zinc-600 dark:text-zinc-400 hover:opacity-80 transition-opacity scale-95 active:duration-150">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+<div class="text-xl font-bold tracking-tighter text-zinc-800 dark:text-zinc-100 uppercase font-manrope">CURATOR</div>
+<div class="flex items-center gap-4">
+<button class="text-zinc-900 dark:text-zinc-50 hover:opacity-80 transition-opacity scale-95 active:duration-150">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-5xl mx-auto">
+<!-- Hero Section Asymmetry -->
+<div class="mb-12">
+<h1 class="editorial-title text-5xl font-extrabold tracking-tight text-on-surface mb-2">MY BAG</h1>
+<p class="text-on-surface-variant font-body text-sm tracking-wide">3 ITEMS SELECTED FOR CURATION</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Cart Items List -->
+<div class="lg:col-span-8 space-y-6">
+<!-- Product Card 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex gap-6 items-center group transition-all duration-300">
+<div class="relative w-32 h-40 overflow-hidden rounded-xl bg-surface-container">
+<img alt="Luxury overcoat" class="w-full h-full object-cover" data-alt="high-end charcoal wool overcoat draped on a minimal wooden hanger against a soft gray editorial studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBr7GIWol44N8UCC9MwqzfJC6O0ZyL0gtNdo46woSoaSQojPdqRMO543de3sflo1QOYKoVka7jURJlOdOFVFVFgtqLsttoV7FVZEio0bTq3MbXyomrLviklIwbklWB1j45vrfkemUrEhKjqYXCxqMOVi-zXGzcZp76z9ykoCQCFA7H_QvxvBZ5V1OSoKWUYS4qklvDY9xbfBtilsXWaG0xBbHvCEqjAioB_SzffGcWtrqYAlJhsHg7s0UTn7aAWIczD-wmvEhdKhmVo"/>
+</div>
+<div class="flex-1 flex flex-col justify-between h-32">
+<div class="flex justify-between items-start">
+<div>
+<span class="label-sm text-[10px] uppercase tracking-[0.15em] font-bold text-tertiary mb-1 block">LIMITED EDITION</span>
+<h3 class="editorial-title text-xl font-bold text-on-surface leading-tight">ARCHIVE WOOL COAT</h3>
+<p class="text-on-surface-variant text-xs mt-1">CHARCOAL / SIZE L</p>
+</div>
+<span class="editorial-title text-lg font-bold">$495.00</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center bg-surface-container-low rounded-full px-3 py-1.5 gap-4">
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="remove">remove</span></button>
+<span class="text-sm font-bold w-4 text-center">1</span>
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="add">add</span></button>
+</div>
+<button class="text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex gap-6 items-center group transition-all duration-300">
+<div class="relative w-32 h-40 overflow-hidden rounded-xl bg-surface-container">
+<img alt="Red sneakers" class="w-full h-full object-cover" data-alt="Close-up of premium red leather sneakers with clean white laces on a polished concrete surface under soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA90tsvOu7QknXZjDoQMEeA_5FpwGIes3wDo4H9hO-CPVqrQF6HNr36RTOEDxiy4m-Az0SFPI9NKbECk5q7SWMoCqn5V46Y1AGj-yyW6_fLcvGfR5W7Lr_i_I3VHeYwN90c85LLKO9pdf7SKzPACqImEs_M-yotlD8Ojo_PjvozsKjfVzlq-nFYmcq7D1-UHu2iZdlkRgf-yc62prXyQ8h4yl1QXZBtY6cuWGV4zGg94xP_h4VtpDqLMX9HMa9F_slqpCpJW-qkv2v5"/>
+</div>
+<div class="flex-1 flex flex-col justify-between h-32">
+<div class="flex justify-between items-start">
+<div>
+<span class="label-sm text-[10px] uppercase tracking-[0.15em] font-bold text-tertiary mb-1 block">NEW ARRIVAL</span>
+<h3 class="editorial-title text-xl font-bold text-on-surface leading-tight">KINETIC RUNNERS</h3>
+<p class="text-on-surface-variant text-xs mt-1">SCARLET / SIZE 10</p>
+</div>
+<span class="editorial-title text-lg font-bold">$180.00</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center bg-surface-container-low rounded-full px-3 py-1.5 gap-4">
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="remove">remove</span></button>
+<span class="text-sm font-bold w-4 text-center">2</span>
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="add">add</span></button>
+</div>
+<button class="text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex gap-6 items-center group transition-all duration-300">
+<div class="relative w-32 h-40 overflow-hidden rounded-xl bg-surface-container">
+<img alt="Luxury watch" class="w-full h-full object-cover" data-alt="Elegant silver analog watch with a minimalist face resting on a piece of raw white marble, soft diffuse lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbf64YUSCgv__n61JQEaAdc7P_kR11Do8X-1zXeUIHzply79eDbj7-F1bu0ffwKgaxxmRMHUxeNsHHf52AiCmS1SnQV5rU-H4vWZC2UbLKDm6Aq-jxutu1icYOcsMJD7ynyOssKKLCtOOyQyqCc18AFxqQG9OHVodwLeSCTZZdRq8g6Vf49n8qeI_Lfv21nluquWRLUbJ1nrIjBVW6zo6dr45By2Y1f1BswFzLls37V_ja8pfCiEPGfeCa7RaRU_U-hXKSQYavyspr"/>
+</div>
+<div class="flex-1 flex flex-col justify-between h-32">
+<div class="flex justify-between items-start">
+<div>
+<span class="label-sm text-[10px] uppercase tracking-[0.15em] font-bold text-tertiary mb-1 block">CURATED ACCESSORY</span>
+<h3 class="editorial-title text-xl font-bold text-on-surface leading-tight">CHRONO MINIMALIST</h3>
+<p class="text-on-surface-variant text-xs mt-1">SILVER / ONE SIZE</p>
+</div>
+<span class="editorial-title text-lg font-bold">$320.00</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center bg-surface-container-low rounded-full px-3 py-1.5 gap-4">
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="remove">remove</span></button>
+<span class="text-sm font-bold w-4 text-center">1</span>
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="add">add</span></button>
+</div>
+<button class="text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary Panel -->
+<div class="lg:col-span-4">
+<div class="bg-surface-container-lowest rounded-xl p-8 sticky top-24 shadow-2xl shadow-zinc-900/5">
+<h2 class="editorial-title text-2xl font-bold mb-8">ORDER SUMMARY</h2>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant uppercase tracking-widest text-[10px] font-bold">Subtotal</span>
+<span class="font-bold">$1,175.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant uppercase tracking-widest text-[10px] font-bold">Shipping</span>
+<span class="font-bold">COMPLIMENTARY</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant uppercase tracking-widest text-[10px] font-bold">Taxes</span>
+<span class="font-bold">$94.00</span>
+</div>
+</div>
+<div class="border-t border-surface-container-high pt-6 mb-8">
+<div class="flex justify-between items-end">
+<span class="editorial-title text-lg font-bold">TOTAL</span>
+<span class="editorial-title text-3xl font-extrabold">$1,269.00</span>
+</div>
+</div>
+<button class="w-full bg-gradient-to-br from-primary to-primary-dim text-on-primary py-5 rounded-md font-bold tracking-[0.2em] text-xs uppercase hover:opacity-90 transition-opacity active:scale-[0.98] duration-200 shadow-xl shadow-primary/20">
+                        PROCEED TO CHECKOUT
+                    </button>
+<div class="mt-8 flex flex-col gap-4">
+<div class="flex items-center gap-3 text-[10px] text-on-surface-variant font-bold tracking-widest uppercase">
+<span class="material-symbols-outlined text-lg" data-icon="verified">verified</span>
+                            SECURE CHECKOUT GUARANTEED
+                        </div>
+<div class="flex items-center gap-3 text-[10px] text-on-surface-variant font-bold tracking-widest uppercase">
+<span class="material-symbols-outlined text-lg" data-icon="local_shipping">local_shipping</span>
+                            ESTIMATED DELIVERY: 2-3 DAYS
+                        </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Curated Upsell Section (Asymmetric Grid) -->
+<section class="mt-24 mb-12">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="editorial-title text-3xl font-extrabold tracking-tight">COMPLETE THE LOOK</h2>
+<p class="text-on-surface-variant text-sm mt-1 uppercase tracking-widest text-[10px] font-bold">CURATED SUGGESTIONS</p>
+</div>
+<a class="text-primary text-[10px] font-bold uppercase tracking-widest border-b border-primary pb-1" href="#">View Collection</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<!-- Upsell 1 -->
+<div class="space-y-4">
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-low group">
+<img alt="Luxury belt" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Minimalist dark brown leather belt with a subtle matte black buckle on a soft beige background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbt1n3gcOULeX1ggkl-ySY1qPEeD-GcLyWv239ZkpP1je3FtFG8JeBkW8lF-YZC_eLw9bj4Q5JuRQSHpf1dCBKMwOGuuNie6yjsLN4Ow-1_5btI54QwLZ_F0DalVtAKPb8pjtR_yG3WOLNtpDXa3P8ZVpvea0vHGybjI_yACv4RvPFe54bLzioQAF54aZY5Aoen6JzbSwl7LwzMCgBBpjVuBvN1lTtOZvvrj49SEz0ZfggNJ4SoU3hLBDfE9wUODiMcmi3K_FQ5ryj"/>
+</div>
+<div>
+<h4 class="font-bold text-xs uppercase tracking-tight">GRAINED LEATHER BELT</h4>
+<p class="text-on-surface-variant text-xs mt-1">$95.00</p>
+</div>
+</div>
+<!-- Upsell 2 (Asymmetric shift) -->
+<div class="space-y-4 translate-y-8">
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-low group">
+<img alt="Fragrance" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Sleek glass perfume bottle with dark liquid and a heavy black cap standing on a textured stone surface with atmospheric shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN6v6zWUxNR3uEUkklL6CPlu4NLuoFWRZRasmg4DWIPV-6ggJXn_0vZ0pW2TOq8Pn0GWNszEjoPscdO_Mj6qVVXfiJVncg_-JUF-c0m_aGbps_lgnT4iWS-gTjdc9aNVNsXQky7ARo6gxkNXorSNlNLw7XYJnxSxrYix0J8fc_B_2MKCNtilpWnnTgGcmDUnrEncB8840EyJGFLwx271wQoK7UApAipKwbwZVc8JEToXeZPCL3BeGjg8h5rb24cXmoAyGu02Rt1sBe"/>
+</div>
+<div>
+<h4 class="font-bold text-xs uppercase tracking-tight">NOIR ESSENCE EAU</h4>
+<p class="text-on-surface-variant text-xs mt-1">$145.00</p>
+</div>
+</div>
+<!-- Upsell 3 -->
+<div class="space-y-4">
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-low group">
+<img alt="Sunglasses" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Premium black acetate sunglasses with dark lenses laid on a stack of art magazines in a bright airy studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0rUM3BVFamFYPVT67wIxJbFpWFL2vAgciNKmyRqM6cNYe7SSiMeSfyAq-c39A2gKDbWPKnX4TP-pgaRE8Nc1tYgKiWF8kXmfb2-incGXJAzHYlo6CagwduMIjeGnTGJ_sWJFAPnRUQrzuEiTqnym9_WzuNYKfisqJVtClhuoOJqTQP1fSkSvHDjLSuY9uS1DahPRkso5xCAYXMb_PP2fcvlVuiY1-q1b1LoTKLX7JPrlqV7enDrlaFP5kyCWl6wUj9Oh1qgHFCX07"/>
+</div>
+<div>
+<h4 class="font-bold text-xs uppercase tracking-tight">OSC-8 SUNGLASSES</h4>
+<p class="text-on-surface-variant text-xs mt-1">$210.00</p>
+</div>
+</div>
+<!-- Upsell 4 (Asymmetric shift) -->
+<div class="space-y-4 translate-y-8">
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-low group">
+<img alt="Cashmere scarf" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Folded dark navy cashmere scarf showing rich soft texture under natural side light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAW6yZJ_9iFdjBYtsHuI4qssEAyq5NOxjwry0GT7XwSoOXyAW5ZtT2lylCfQP8WpdwDIrV7E3xfLNkhBrQj_NefJpqRkKx4wnIThv0z-hCQC6NBGvb5vDAVvjy7RJyahUU3GvO3NptT2edx5AE3EbR4NH-xS2Kdp-c30g3VQ6Js1y30X1Zch5WZMz0ZSi7-PH36KIMnt5ZEHx7um4CSX9DEJF3gfIY0MkmyQUSpSyuBHuOJCvpZCBpOSCqZFoTaDwZNkvbf5xLDdVzB"/>
+</div>
+<div>
+<h4 class="font-bold text-xs uppercase tracking-tight">ULTRA CASHMERE WRAP</h4>
+<p class="text-on-surface-variant text-xs mt-1">$160.00</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 bg-slate-50/70 dark:bg-zinc-900/70 backdrop-blur-xl flex justify-around items-center px-8 pb-safe z-50 border-t border-zinc-200/20 shadow-2xl shadow-zinc-900/5">
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 pt-2 hover:text-zinc-700 dark:hover:text-zinc-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-inter text-[10px] font-bold uppercase tracking-widest mt-1">HOME</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-900 dark:text-zinc-50 font-bold border-t-2 border-zinc-800 dark:border-zinc-100 pt-2 active:scale-[0.98] transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_cart" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+<span class="font-inter text-[10px] font-bold uppercase tracking-widest mt-1">CART</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 pt-2 hover:text-zinc-700 dark:hover:text-zinc-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-inter text-[10px] font-bold uppercase tracking-widest mt-1">PROFILE</span>
+</a>
+</nav>
+</body></html>
